@@ -1,7 +1,6 @@
 #include "ThreadTemplate.hpp"
 #include <unistd.h>
 
-// 我们可以传递对象吗？？？
 class ThreadData
 {
 public:

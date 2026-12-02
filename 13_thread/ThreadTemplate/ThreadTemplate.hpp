@@ -25,7 +25,7 @@ namespace lzh
         // 如果routine是成员函数，默认第一个参数是this!
         static void *Routine(void *args)
         {
-            Thread<T> *Self = static_cast<Thread<T> *>(args);
+            Thread<T>* Self = static_cast<Thread<T>*>(args);
 
             pthread_setname_np(Self->_tid, Self->_name.c_str());
 
