@@ -4,7 +4,7 @@
 #include <string>
 #include <string.h>
 
-namespace lzh
+namespace MutexModule
 {
     class Mutex
     {

@@ -7,7 +7,7 @@
 
 using namespace lzh;
 
-static int ticket = 10000;
+static int ticket = 1000;
 
 pthread_mutex_t glock = PTHREAD_ADAPTIVE_MUTEX_INITIALIZER_NP;
 
