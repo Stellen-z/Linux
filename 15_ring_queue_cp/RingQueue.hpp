@@ -4,7 +4,7 @@
 #include "Sem.hpp"
 #include <vector>
 
-using namespace MutexMoudle;
+using namespace MutexModule;
 using namespace SemMoudle;
 
 const static int gdefaultcap = 5;
