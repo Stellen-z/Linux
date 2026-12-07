@@ -2,13 +2,13 @@
 
 #include <iostream>
 #include <pthread.h>
-#include "MutexModule.hpp"
 #include <filesystem>
 #include <fstream>
 #include <sstream>
 #include <memory>
 #include <ctime>
 #include <unistd.h>
+#include "Mutex.hpp"
 
 #define SEP '/'
 #define PATH "./"
@@ -16,10 +16,11 @@
 
 #define gsep "\r\n"
 
+
 namespace LogModule
 {
-    using namespace MutexModule;
 
+    using namespace MutexModule;
     // 1.策略模式
     class LogStrategy
     {
@@ -32,7 +33,7 @@ namespace LogModule
     public:
         ConsoleStrategy() {}
 
-        // 输出日志到屏幕上
+        // 输出到屏幕上
         virtual void SyncStrategy(const std::string& msg) override
         {
             MutexGuard mutex_guard(_mutex);

@@ -1,3 +1,4 @@
+#pragma once
 #include <iostream>
 #include <mutex>
 #include <pthread.h>
@@ -17,7 +18,6 @@ namespace MutexModule
                 std::cerr << "mutex fail" << strerror(n) << std::endl;
             }
         }
-
     
         void Lock()
         {
@@ -35,6 +35,11 @@ namespace MutexModule
             {
                 std::cerr << "unlock fail" << strerror(n) << std::endl;
             }
+        }
+
+        pthread_mutex_t* GetMutex()
+        {
+            return &_lock;
         }
 
         ~Mutex()

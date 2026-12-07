@@ -1,18 +1,32 @@
-#include "Log.hpp"
 #include <memory>
+#include "ThreadPool.hpp"
+#include "Task.hpp"
 
 using namespace LogModule;
+using namespace ThreadPoolModule;
 
 int main()
 {
-    Enable_Console_Log_Strategy();
+    ThreadPool<task_t>* tp = new ThreadPool<task_t>();
+    tp->Start();
 
-    LOG(LogLevel::DEBUG) << "hello world" << 3.141;
-    LOG(LogLevel::DEBUG) << "hello world" << 3.142;
+    while (1)
+    {
+        sleep(1);
+        tp->PushTask(DownLoad);
+    }
 
-    Enable_File_Log_Strategy();
-    LOG(LogLevel::DEBUG) << "hello world" << 3.143;
-    LOG(LogLevel::DEBUG) << "hello world" << 3.144;
+    sleep(200);
+
+
+    // Enable_Console_Log_Strategy();
+
+    // LOG(LogLevel::DEBUG) << "hello world" << 3.141;
+    // LOG(LogLevel::DEBUG) << "hello world" << 3.142;
+
+    // Enable_File_Log_Strategy();
+    // LOG(LogLevel::DEBUG) << "hello world" << 3.143;
+    // LOG(LogLevel::DEBUG) << "hello world" << 3.144;
 
     // std::unique_ptr<LogStrategy> strategy = std::make_unique<ConsoleStrategy>(); // C++14
     // std::unique_ptr<LogStrategy> strategy = std::make_unique<FileLogStrategy>(); // C++14
