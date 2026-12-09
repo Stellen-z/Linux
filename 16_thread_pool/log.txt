@@ -80,3 +80,40 @@
 [2026-12-07 - 15:13:44] [DEBUG][2657967] [ThreadPool.hpp] [43] - thread-2is running
 [2026-12-07 - 15:13:44] [DEBUG][2657967] [ThreadPool.hpp] [43] - thread-4is running
 [2026-12-07 - 15:13:44] [DEBUG][2657967] [ThreadPool.hpp] [43] - thread-1is running
+[2026-12-09 - 21:46:19] [INFO][3419345] [ThreadPool.hpp] [72] - thread-1 start a new thread!
+[2026-12-09 - 21:46:19] [INFO][3419345] [ThreadPool.hpp] [72] - thread-2 start a new thread!
+[2026-12-09 - 21:46:19] [INFO][3419345] [ThreadPool.hpp] [72] - thread-3 start a new thread!
+[2026-12-09 - 21:46:19] [INFO][3419345] [ThreadPool.hpp] [72] - thread-4 start a new thread!
+[2026-12-09 - 21:46:19] [INFO][3419345] [ThreadPool.hpp] [72] - thread-5 start a new thread!
+[2026-12-09 - 21:46:24] [INFO][3419345] [ThreadPool.hpp] [31] - 唤醒所有休眠线程
+[2026-12-09 - 21:46:24] [INFO][3419345] [ThreadPool.hpp] [97] - thread-3 线程退出!
+[2026-12-09 - 21:46:24] [INFO][3419345] [ThreadPool.hpp] [97] - thread-1 线程退出!
+[2026-12-09 - 21:46:24] [INFO][3419345] [ThreadPool.hpp] [97] - thread-2 线程退出!
+[2026-12-09 - 21:46:24] [INFO][3419345] [ThreadPool.hpp] [97] - thread-5 线程退出!
+[2026-12-09 - 21:46:24] [INFO][3419345] [ThreadPool.hpp] [97] - thread-4 线程退出!
+[2026-12-09 - 21:46:24] [INFO][3419345] [ThreadPool.hpp] [139] - join thread-1success!
+[2026-12-09 - 21:46:24] [INFO][3419345] [ThreadPool.hpp] [139] - join thread-2success!
+[2026-12-09 - 21:46:24] [INFO][3419345] [ThreadPool.hpp] [139] - join thread-3success!
+[2026-12-09 - 21:46:24] [INFO][3419345] [ThreadPool.hpp] [139] - join thread-4success!
+[2026-12-09 - 21:46:24] [INFO][3419345] [ThreadPool.hpp] [139] - join thread-5success!
+[2026-12-09 - 21:52:04] [INFO][3421749] [ThreadPool.hpp] [72] -  start a new thread: thread-1
+[2026-12-09 - 21:52:04] [INFO][3421749] [ThreadPool.hpp] [72] -  start a new thread: thread-2
+[2026-12-09 - 21:52:04] [INFO][3421749] [ThreadPool.hpp] [72] -  start a new thread: thread-3
+[2026-12-09 - 21:52:04] [INFO][3421749] [ThreadPool.hpp] [72] -  start a new thread: thread-4
+[2026-12-09 - 21:52:04] [INFO][3421749] [ThreadPool.hpp] [72] -  start a new thread: thread-5
+[2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [31] - 唤醒所有休眠线程
+[2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [97] - thread-1 线程退出!
+[2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [97] - thread-3 线程退出!
+[2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [97] - thread-2 线程退出!
+[2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [97] - thread-4 线程退出!
+[2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [97] - thread-5 线程退出!
+[2026-12-09 - 21:52:09] [DEBUG][3421749] [Thread.hpp] [106] - join success!
+[2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [139] - join thread-1success!
+[2026-12-09 - 21:52:09] [DEBUG][3421749] [Thread.hpp] [106] - join success!
+[2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [139] - join thread-2success!
+[2026-12-09 - 21:52:09] [DEBUG][3421749] [Thread.hpp] [106] - join success!
+[2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [139] - join thread-3success!
+[2026-12-09 - 21:52:09] [DEBUG][3421749] [Thread.hpp] [106] - join success!
+[2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [139] - join thread-4success!
+[2026-12-09 - 21:52:09] [DEBUG][3421749] [Thread.hpp] [106] - join success!
+[2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [139] - join thread-5success!

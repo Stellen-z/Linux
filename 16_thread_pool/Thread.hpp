@@ -6,10 +6,12 @@
 #include <cstring>
 #include <functional>
 #include "Mutex.hpp"
+#include "Log.hpp"
 
 namespace ThreadModule
 {
     using namespace MutexModule;
+    using namespace LogModule;
 
     using func_t = std::function<void()>;
 
@@ -48,7 +50,7 @@ namespace ThreadModule
             int n = pthread_create(&_tid, nullptr, Routine, this);
             if (n != 0)
             {
-                std::cerr << "create thread error" << strerror(n) << std::endl;
+                LOG(LogLevel::DEBUG) << "create thread error" << strerror(n);
                 return false;
             }
             // 线程默认不分离
@@ -79,12 +81,12 @@ namespace ThreadModule
                 int n = pthread_cancel(_tid);
                 if (n == 0)
                 {
-                    std::cout << "cancel success!" << std::endl;
+                    LOG(LogLevel::DEBUG) << "cancel success!" << strerror(n);
                     _is_running = false;
                 }
                 else
                 {
-                    std::cout << "cancel error!" << strerror(n) << std::endl;
+                    LOG(LogLevel::DEBUG) << "cancel error!" << strerror(n);
                     return;
                 }
             }
@@ -94,16 +96,16 @@ namespace ThreadModule
         {
             if (_is_detach)
             {
-                std::cout << "thread has datched!" << std::endl;
+                LOG(LogLevel::DEBUG) << "thread has datched!";
                 return;
             }
 
             // 回收线程
             int n = pthread_join(_tid, nullptr);
             if (n == 0)
-                std::cout << "join success!" << std::endl;
+                LOG(LogLevel::DEBUG) << "join success!";
             else
-                std::cout << "join error" << std::endl;
+                LOG(LogLevel::DEBUG) << "join error!";
         }
 
         ~Thread() {}
@@ -113,7 +115,7 @@ namespace ThreadModule
         bool _is_detach;
         bool _is_running;
         std::string _name;
-        func_t _func; // 回调函数
+        func_t _func; // 回调函数 -> function对象
 
         Mutex _mutex;
     };

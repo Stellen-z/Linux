@@ -9,12 +9,10 @@ int main()
 {
     ThreadPool<task_t>* tp = new ThreadPool<task_t>();
     tp->Start();
+    sleep(5);
 
-    while (1)
-    {
-        sleep(1);
-        tp->PushTask(DownLoad);
-    }
+    tp->Stop();
+    tp->Join();
 
     sleep(200);
 
