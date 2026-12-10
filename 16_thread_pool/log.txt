@@ -117,3 +117,13 @@
 [2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [139] - join thread-4success!
 [2026-12-09 - 21:52:09] [DEBUG][3421749] [Thread.hpp] [106] - join success!
 [2026-12-09 - 21:52:09] [INFO][3421749] [ThreadPool.hpp] [139] - join thread-5success!
+[2026-12-10 - 13:00:04] [INFO][3632304] [ThreadPool.hpp] [72] -  start a new thread: thread-1
+[2026-12-10 - 13:00:04] [INFO][3632304] [ThreadPool.hpp] [72] -  start a new thread: thread-2
+[2026-12-10 - 13:00:04] [INFO][3632304] [ThreadPool.hpp] [72] -  start a new thread: thread-3
+[2026-12-10 - 13:00:04] [INFO][3632304] [ThreadPool.hpp] [72] -  start a new thread: thread-4
+[2026-12-10 - 13:00:04] [INFO][3632304] [ThreadPool.hpp] [72] -  start a new thread: thread-5
+[2026-12-10 - 13:01:30] [INFO][3632813] [ThreadPool.hpp] [72] -  start a new thread: thread-1
+[2026-12-10 - 13:01:30] [INFO][3632813] [ThreadPool.hpp] [72] -  start a new thread: thread-2
+[2026-12-10 - 13:01:30] [INFO][3632813] [ThreadPool.hpp] [72] -  start a new thread: thread-3
+[2026-12-10 - 13:01:30] [INFO][3632813] [ThreadPool.hpp] [72] -  start a new thread: thread-4
+[2026-12-10 - 13:01:30] [INFO][3632813] [ThreadPool.hpp] [72] -  start a new thread: thread-5

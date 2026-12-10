@@ -7,14 +7,20 @@ using namespace ThreadPoolModule;
 
 int main()
 {
-    ThreadPool<task_t>* tp = new ThreadPool<task_t>();
-    tp->Start();
-    sleep(5);
+    ThreadPool<task_t>::GetInstance();
+    // ThreadPool<task_t>* tp = new ThreadPool<task_t>();
+    // tp->Start();
 
-    tp->Stop();
-    tp->Join();
+    // tp->Stop();
 
-    sleep(200);
+    int cnt = 10;
+    while(cnt--)
+    {
+        ThreadPool<task_t>::GetInstance()->EnQueue(DownLoad);
+        sleep(1);
+    }
+
+    ThreadPool<task_t>::GetInstance()->Join();
 
 
     // Enable_Console_Log_Strategy();

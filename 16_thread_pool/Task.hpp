@@ -11,9 +11,7 @@ using task_t = std::function<void()>;
 void DownLoad()
 {
     // std::cout << "我是一个下载任务..." << std::endl;
-    Enable_Console_Log_Strategy();
     LOG(LogLevel::DEBUG) << "我是一个下载任务...";
-    sleep(1); // 假设处理任务比较耗时
 }
 
 class Task

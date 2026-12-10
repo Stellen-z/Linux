@@ -161,8 +161,8 @@ namespace LogModule
     public:
         Logger()
         {
-            // EnableConsoleStrategy();
-            EnableFileStrategy();
+            EnableConsoleStrategy();
+            // EnableFileStrategy();
         }
 
         void EnableConsoleStrategy()
